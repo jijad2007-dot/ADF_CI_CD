@@ -1,0 +1,17 @@
+{
+	"name": "wait_sample",
+	"properties": {
+		"activities": [
+			{
+				"name": "wait_sample",
+				"type": "Wait",
+				"dependsOn": [],
+				"userProperties": [],
+				"typeProperties": {
+					"waitTimeInSeconds": 10
+				}
+			}
+		],
+		"annotations": []
+	}
+}
